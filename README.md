@@ -36,7 +36,7 @@ views/                     one file per page
 ## Run locally
 
 ```
-git clone https://github.com/<your-username>/personal-finance-tracker.git
+git clone https://github.com/qwerty00123134/personal-finance-tracker.git
 cd personal-finance-tracker
 python -m venv venv
 venv\Scripts\activate
