@@ -1,0 +1,8 @@
+﻿finance.db
+*.db
+__pycache__/
+*.pyc
+venv/
+.venv/
+.streamlit/secrets.toml
+.vscode/
